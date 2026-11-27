@@ -64,3 +64,4 @@ Many online converters upload your file to a server. That is a problem for API r
 ## Feedback
 
 Found a file a tool gets wrong? Open an issue with a small sample (remove any private data) and what you expected.
+https://dev.to/json2csv/why-excel-breaks-your-json-to-csv-conversions-and-how-to-stop-it-1ie1
